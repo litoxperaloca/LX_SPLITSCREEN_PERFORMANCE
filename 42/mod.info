@@ -1,0 +1,15 @@
+name=LX Split-Screen Performance [B42]
+id=LX_SPLITSCREEN_PERFORMANCE
+author=litoxperaloca
+description=[EN] Smoother split-screen for Project Zomboid Build 42. The game draws the world once per player, and keeps each piece of map already painted, one copy for each view. Walking, turning or carrying a torch changes the light of almost every piece, and the game repaints them all at once, in both views. This spreads those repaints over a few frames: the piece you stand on and anything that really changes (an object, a door, a wall being cut away) is always repainted at once. It also stops the second view from repeating what the first one already worked out. Nothing in your saved game changes and it can be turned off while playing, in Options - Mods. For the first 4 minutes of each game it alternates with and without the mod and writes both results to console.txt, so you can see what it does on your PC.
+description=<LINE>
+description=[ES] Pantalla dividida más fluida para Project Zomboid Build 42. El juego dibuja el mundo una vez por jugador y guarda ya pintado cada pedazo de mapa, uno para cada vista. Caminar, girar o llevar una linterna cambia la luz de casi todos, y el juego los repinta todos juntos en las dos vistas. Esto reparte esos repintados en unos pocos cuadros: el pedazo donde estás parado y lo que cambia de verdad (un objeto, una puerta, una pared que se corta) se repintan siempre en el momento. También evita que la segunda vista repita cuentas que ya hizo la primera. No cambia nada de tu partida y se apaga mientras jugás, en Opciones - Mods. Los primeros 4 minutos de cada partida alterna con y sin el mod y anota los dos resultados en console.txt, para ver cuánto ahorra en tu PC.
+modversion=0.1.0
+versionMin=42.23
+poster=poster.png
+icon=icon.png
+require=\ZombieBuddy
+loadModAfter=\ZombieBuddy
+javaJarFile=media/java/LXSplitPerformance.jar
+javaPkgName=lx.splitperf
+ZBVersionMin=2.3.0

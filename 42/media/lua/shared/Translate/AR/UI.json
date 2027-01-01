@@ -1,0 +1,16 @@
+{
+    "UI_LXSP_name": "LX Split-Screen Performance: rendimiento de a dos",
+    "UI_LXSP_desc": "El juego dibuja el mundo una vez por jugador. Esto reparte y saca el trabajo que se repite en cada vista. No cambia nada de tu partida.",
+    "UI_LXSP_no_java": "No está funcionando: hace falta ZombieBuddy y aceptar su permiso. Lo demás sigue como siempre.",
+    "UI_LXSP_on": "Menos trabajo por cuadro",
+    "UI_LXSP_on_tip": "Apagalo para volver al juego tal como es, sin reiniciar.",
+    "UI_LXSP_light": "Pedazos de mapa a los que se les rehace la luz por cuadro y por jugador",
+    "UI_LXSP_light_tip": "Al caminar, girar o llevar una linterna el juego rehace casi todo lo que se ve. Con menos pedazos por cuadro anda más fluido y la luz llega unas centésimas de segundo después.",
+    "UI_LXSP_light_8": "8: lo más parecido al original",
+    "UI_LXSP_light_4": "4: recomendado",
+    "UI_LXSP_light_2": "2: lo más liviano",
+    "UI_LXSP_alone": "También con un solo jugador",
+    "UI_LXSP_alone_tip": "Reparte la luz también cuando jugás solo.",
+    "UI_LXSP_compare": "Medir al empezar cada partida",
+    "UI_LXSP_compare_tip": "Los primeros 4 minutos alterna 20 segundos con el mod y 20 sin él, y anota los dos resultados en console.txt."
+}

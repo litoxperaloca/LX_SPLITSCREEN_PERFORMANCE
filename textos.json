@@ -1,0 +1,60 @@
+{
+  "UI_LXSP_name": {
+    "EN": "LX Split-Screen Performance",
+    "ES": "LX Split-Screen Performance: rendimiento de a dos",
+    "RU": "LX Split-Screen Performance: скорость вдвоём"
+  },
+  "UI_LXSP_desc": {
+    "EN": "The game draws the world once per player. This spreads and removes work that is repeated in every view. It changes nothing in your game.",
+    "ES": "El juego dibuja el mundo una vez por jugador. Esto reparte y saca el trabajo que se repite en cada vista. No cambia nada de tu partida.",
+    "RU": "Игра рисует мир отдельно для каждого игрока. Мод распределяет и убирает работу, которая повторяется в каждой половине. В вашей партии ничего не меняется."
+  },
+  "UI_LXSP_no_java": {
+    "EN": "Not working: it needs ZombieBuddy and its permission. Everything else stays as usual.",
+    "ES": "No está funcionando: hace falta ZombieBuddy y aceptar su permiso. Lo demás sigue como siempre.",
+    "RU": "Не работает: нужен ZombieBuddy и его разрешение. Всё остальное как обычно."
+  },
+  "UI_LXSP_on": {
+    "EN": "Less work per frame",
+    "ES": "Menos trabajo por cuadro",
+    "RU": "Меньше работы на кадр"
+  },
+  "UI_LXSP_on_tip": {
+    "EN": "Turn it off to go back to the game as it is, without restarting.",
+    "ES": "Apagalo para volver al juego tal como es, sin reiniciar.",
+    "RU": "Отключите, чтобы вернуть обычную игру без перезапуска."
+  },
+  "UI_LXSP_light": {
+    "EN": "Pieces of map whose light is redrawn per frame, per player",
+    "ES": "Pedazos de mapa a los que se les rehace la luz por cuadro y por jugador",
+    "RU": "Сколько участков карты перерисовывать при смене света за кадр на игрока"
+  },
+  "UI_LXSP_light_tip": {
+    "EN": "When you walk, turn or carry a torch, the game redraws almost everything on screen. Fewer pieces per frame is smoother, and the light arrives a few hundredths of a second later.",
+    "ES": "Al caminar, girar o llevar una linterna el juego rehace casi todo lo que se ve. Con menos pedazos por cuadro anda más fluido y la luz llega unas centésimas de segundo después.",
+    "RU": "Когда вы идёте, поворачиваетесь или несёте фонарь, игра перерисовывает почти всё на экране. Чем меньше участков за кадр, тем плавнее, а свет приходит на сотые доли секунды позже."
+  },
+  "UI_LXSP_light_8": { "EN": "8: closest to the original", "ES": "8: lo más parecido al original", "RU": "8: ближе всего к оригиналу" },
+  "UI_LXSP_light_4": { "EN": "4: recommended", "ES": "4: recomendado", "RU": "4: рекомендуется" },
+  "UI_LXSP_light_2": { "EN": "2: the lightest", "ES": "2: lo más liviano", "RU": "2: самый лёгкий" },
+  "UI_LXSP_alone": {
+    "EN": "Also with one player",
+    "ES": "También con un solo jugador",
+    "RU": "И с одним игроком"
+  },
+  "UI_LXSP_alone_tip": {
+    "EN": "Spreads the light in single player too.",
+    "ES": "Reparte la luz también cuando jugás solo.",
+    "RU": "Распределяет свет и в одиночной игре."
+  },
+  "UI_LXSP_compare": {
+    "EN": "Measure at the start of each game",
+    "ES": "Medir al empezar cada partida",
+    "RU": "Измерять в начале каждой партии"
+  },
+  "UI_LXSP_compare_tip": {
+    "EN": "For the first 4 minutes it alternates 20 seconds with the mod and 20 without, and writes both results to console.txt.",
+    "ES": "Los primeros 4 minutos alterna 20 segundos con el mod y 20 sin él, y anota los dos resultados en console.txt.",
+    "RU": "Первые 4 минуты чередует 20 секунд с модом и 20 без него и пишет оба результата в console.txt."
+  }
+}

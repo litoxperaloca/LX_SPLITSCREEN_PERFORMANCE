@@ -1,0 +1,16 @@
+{
+    "UI_LXSP_name": "LX Split-Screen Performance",
+    "UI_LXSP_desc": "The game draws the world once per player. This spreads and removes work that is repeated in every view. It changes nothing in your game.",
+    "UI_LXSP_no_java": "Not working: it needs ZombieBuddy and its permission. Everything else stays as usual.",
+    "UI_LXSP_on": "Less work per frame",
+    "UI_LXSP_on_tip": "Turn it off to go back to the game as it is, without restarting.",
+    "UI_LXSP_light": "Pieces of map whose light is redrawn per frame, per player",
+    "UI_LXSP_light_tip": "When you walk, turn or carry a torch, the game redraws almost everything on screen. Fewer pieces per frame is smoother, and the light arrives a few hundredths of a second later.",
+    "UI_LXSP_light_8": "8: closest to the original",
+    "UI_LXSP_light_4": "4: recommended",
+    "UI_LXSP_light_2": "2: the lightest",
+    "UI_LXSP_alone": "Also with one player",
+    "UI_LXSP_alone_tip": "Spreads the light in single player too.",
+    "UI_LXSP_compare": "Measure at the start of each game",
+    "UI_LXSP_compare_tip": "For the first 4 minutes it alternates 20 seconds with the mod and 20 without, and writes both results to console.txt."
+}
