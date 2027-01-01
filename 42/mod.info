@@ -8,6 +8,7 @@ modversion=0.1.0
 versionMin=42.23
 poster=poster.png
 icon=icon.png
+url=https://github.com/litoxperaloca/LX_SPLITSCREEN_PERFORMANCE
 require=\ZombieBuddy
 loadModAfter=\ZombieBuddy
 javaJarFile=media/java/LXSplitPerformance.jar
